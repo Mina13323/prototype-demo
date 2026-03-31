@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر LOGO | متجرك المتكامل لحلول الطباعة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: var(--off-white);">
+
+    <!-- Header Section -->
+    <header class="header header--sticky">
+        <div class="container navbar">
+            <a href="index.html" class="logo">LOGO</a>
+            <nav class="nav" id="main-nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">الرئيسية</a></li>
+                    <li><a href="shop.html" class="nav__link nav__link--active">المتجر</a></li>
+                    <li><a href="#categories" class="nav__link">التصنيفات</a></li>
+                    <li><a href="about.html" class="nav__link">من نحن</a></li>
+                    <li><a href="contact.html" class="nav__link">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="u-flex">
+                <button class="mobile-toggle" id="mobile-toggle"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="u-py-2xl" style="padding-top: 150px;">
+        <div class="container">
+            <div class="u-text-center u-mb-xl">
+                <h1 class="u-weight-900" style="font-size: 3rem;">متجـر كـل الحـلول</h1>
+                <p class="u-text-muted">نحن هنا لخدمة تطلعاتكم الإبداعية وتقديم مطبوعات تليق بمشروعكم.</p>
+            </div>
+
+            <!-- Shop Controls -->
+            <div class="card u-mb-xl" style="padding: 30px; display: flex; flex-wrap: wrap; gap: 30px; align-items: center; justify-content: space-between;">
+                <div class="u-flex" style="flex: 1; max-width: 400px; background: #fff; border: 1px solid var(--border); border-radius: 5px; padding: 2px 15px;">
+                    <i class="fa-solid fa-magnifying-glass u-text-light"></i>
+                    <input type="text" placeholder="ابحث عن منتج..." style="border: none; padding: 12px; width: 100%; outline: none; font-size: 0.9rem;">
+                </div>
+                
+                <div class="u-flex" style="gap: 12px; flex-wrap: wrap;">
+                    <button class="btn btn--primary" style="padding: 8px 18px; font-size: 0.85rem;" data-category="all">الكل</button>
+                    <button class="btn btn--outline" style="padding: 8px 18px; font-size: 0.85rem;" data-category="paper">المطبوعات الورقية</button>
+                    <button class="btn btn--outline" style="padding: 8px 18px; font-size: 0.85rem;" data-category="packaging">التغليف والعلب</button>
+                    <button class="btn btn--outline" style="padding: 8px 18px; font-size: 0.85rem;" data-category="gifts">الهدايا الدعائية</button>
+                    <button class="btn btn--outline" style="padding: 8px 18px; font-size: 0.85rem;" data-category="shipping">حلول الشحن</button>
+                </div>
+            </div>
+
+            <!-- Products Grid (4-Column) -->
+            <div class="u-grid grid-4" id="products-grid">
+                <!-- Product 1 -->
+                <div class="card product-card reveal" data-category="paper">
+                    <div class="product-card__visual">
+                        <img src="assets/img/business-cards.png" alt="Business Cards" class="product-img">
+                        <span class="product-card__tag" style="background: var(--primary);">هوية مميزة</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 style="font-size: 1.05rem;" class="u-mb-sm">كارت بيزنس فاخر (وجهين)</h3>
+                        <p class="u-text-muted u-mb-md" style="font-size: 0.8rem;">ورق 350 جرام، خامات متميزة، طباعة وجهين بأعلى دقة.</p>
+                        <div class="u-flex-between">
+                            <span class="product-card__price">250 - 450 ج.م</span>
+                            <button class="btn btn--outline btn-quick-view" style="padding: 6px 12px; font-size: 0.75rem;">التفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="card product-card reveal reveal-delay-1" data-category="packaging">
+                    <div class="product-card__visual">
+                        <img src="assets/img/packaging-boxes.png" alt="Packaging Box" class="product-img">
+                        <span class="product-card__tag" style="background: var(--accent);">آمن للغذاء</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 style="font-size: 1.05rem;" class="u-mb-sm">علب برجر (لوجو مخصص)</h3>
+                        <p class="u-text-muted u-mb-md" style="font-size: 0.8rem;">تغليف آمن، طباعة أوفست عالية الجودة للمطاعم والكافيهات.</p>
+                        <div class="u-flex-between">
+                            <span class="product-card__price">550 - 1200 ج.م</span>
+                            <button class="btn btn--outline btn-quick-view" style="padding: 6px 12px; font-size: 0.75rem;">التفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="card product-card reveal reveal-delay-2" data-category="shipping">
+                    <div class="product-card__visual">
+                        <img src="assets/img/shipping-bags.png" alt="Shipping Bag" class="product-img">
+                    </div>
+                    <div class="product-card__content">
+                        <h3 style="font-size: 1.05rem;" class="u-mb-sm">أكياس شحن بولي (مطبوعة)</h3>
+                        <p class="u-text-muted u-mb-md" style="font-size: 0.8rem;">أكياس قوية مضادة للقطع والماء، مقاسات مختلفة للتجار الأونلاين.</p>
+                        <div class="u-flex-between">
+                            <span class="product-card__price">250 - 600 ج.م</span>
+                            <button class="btn btn--outline btn-quick-view" style="padding: 6px 12px; font-size: 0.75rem;">التفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="card product-card reveal reveal-delay-3" data-category="promo">
+                    <div class="product-card__visual">
+                        <img src="https://images.unsplash.com/photo-1531050171602-70b4a372b29d?auto=format&fit=crop&q=80&w=800" alt="Rollup" class="product-img">
+                        <span class="product-card__tag" style="background: var(--success);">تجهيز معارض</span>
+                    </div>
+                    <div class="product-card__content">
+                        <h3 style="font-size: 1.05rem;" class="u-mb-sm">رول أب إعلاني (Stand)</h3>
+                        <p class="u-text-muted u-mb-md" style="font-size: 0.8rem;">قاعدة ألومنيوم، طباعة عالية الدقة، سهل الحمل والتركيب.</p>
+                        <div class="u-flex-between">
+                            <span class="product-card__price">950 - 1200 ج.م</span>
+                            <button class="btn btn--outline btn-quick-view" style="padding: 6px 12px; font-size: 0.75rem;">التفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 5 -->
+                <div class="card product-card reveal" data-category="gifts">
+                    <div class="product-card__visual">
+                        <img src="https://images.unsplash.com/photo-1577962915339-6e3e5716dfd6?auto=format&fit=crop&q=80&w=800" alt="Mug" class="product-img">
+                    </div>
+                    <div class="product-card__content">
+                        <h3 style="font-size: 1.05rem;" class="u-mb-sm">مج سراميك (شعار شركتك)</h3>
+                        <p class="u-text-muted u-mb-md" style="font-size: 0.8rem;">طباعة سبلوميشن ثابتة، هدية ترويجية مثالية لعملائكم وموظفيكم.</p>
+                        <div class="u-flex-between">
+                            <span class="product-card__price">45 - 85 ج.م</span>
+                            <button class="btn btn--outline btn-quick-view" style="padding: 6px 12px; font-size: 0.75rem;">التفاصيل</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Loader Indicator -->
+            <div class="u-text-center u-mt-xl" id="shop-loader" style="display: none;">
+                <i class="fa-solid fa-circle-notch fa-spin u-text-primary" style="font-size: 2rem;"></i>
+                <p class="u-mt-sm">جاري تحميل المزيد...</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal (Shared UI - Refined) -->
+    <div class="modal" id="quick-view">
+        <div class="modal__backdrop" id="modal-backdrop"></div>
+        <div class="modal__box">
+            <div class="product-card__visual" style="height: 100%; min-height: 400px; border-radius: 0;">
+                <img src="assets/img/business-cards.png" alt="Product Detail" class="product-img">
+            </div>
+            <div style="padding: 40px; display: flex; flex-direction: column;">
+                <div class="u-flex-between u-mb-sm">
+                    <span class="product-card__tag" style="position: static; background: var(--off-white); color: var(--primary); border: 1px solid var(--primary);">خامات أصلية</span>
+                    <span class="u-text-muted" style="font-size: 0.8rem;">رقم المنتج: <span id="qv-sku">PRD-002</span></span>
+                </div>
+                
+                <h2 id="qv-title" class="u-mb-sm" style="font-size: 2rem;">اسم المنتج</h2>
+                <p id="qv-desc" class="u-mb-lg" style="font-size: 0.95rem; color: var(--text-muted);">وصف تفصيلي للمواصفات الفنية والمميزات النوعية للطباعة الفاخرة.</p>
+                
+                <div class="qv-options u-mb-lg">
+                    <div class="form-field-group">
+                        <label class="input-label">المواصفات المختارة</label>
+                        <select class="premium-select">
+                            <option>كوشيه 300 جرام + سلوفان</option>
+                            <option>فابريانو 350 جرام (فاخر)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="u-flex-between u-mb-xl" style="background: white; border: 1px solid var(--border); padding: 15px; border-radius: 10px;">
+                    <div>
+                        <small class="u-text-muted" style="display: block; margin-bottom: 5px;">الكمية المطلوبة</small>
+                        <div class="u-flex" style="background: var(--off-white); border-radius: 5px; padding: 5px 10px;">
+                            <button id="qty-minus" style="background: none; border: none; cursor: pointer; color: var(--primary); font-size: 1.2rem; font-weight: 800; padding: 0 5px;">-</button>
+                            <input type="number" id="qty-input" value="100" style="width: 60px; text-align: center; border: none; background: transparent; font-weight: 800; font-size: 1.1rem;" readonly>
+                            <button id="qty-plus" style="background: none; border: none; cursor: pointer; color: var(--primary); font-size: 1.2rem; font-weight: 800; padding: 0 5px;">+</button>
+                        </div>
+                    </div>
+                    <div style="text-align: left;">
+                        <small class="u-text-muted" style="display: block; margin-bottom: 5px;">السعر التقريبي</small>
+                        <span id="qv-price" class="u-weight-900 u-text-primary" style="font-size: 1.8rem;">250 ج.م</span>
+                    </div>
+                </div>
+
+                <div class="u-grid" style="grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <button class="btn btn--buy"><i class="fa-solid fa-bolt"></i> اطلب الآن</button>
+                    <button class="btn btn--cart"><i class="fa-solid fa-cart-shopping"></i> أضف للسلة</button>
+                    <a href="https://wa.me/20123456789" class="btn btn--outline btn--whatsapp" style="grid-column: span 2;">
+                        <i class="fa-brands fa-whatsapp"></i> استفسار سريع عبر واتساب
+                    </a>
+                </div>
+            </div>
+            <button id="modal-x" style="position: absolute; top: 15px; left: 15px; background: white; border: none; width: 40px; height: 40px; border-radius: 50%; font-size: 1.5rem; color: var(--primary); cursor: pointer; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-md);">&times;</button>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+    <script src="js/shop.js"></script>
+</body>
+</html>

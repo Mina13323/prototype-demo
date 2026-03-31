@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | مطبعة LOGO - استشارات طباعية احترافية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="background: var(--off-white);">
+
+    <!-- Header Section -->
+    <header class="header header--sticky">
+        <div class="container navbar">
+            <a href="index.html" class="logo">LOGO</a>
+            <nav class="nav" id="main-nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">الرئيسية</a></li>
+                    <li><a href="shop.html" class="nav__link">المتجر</a></li>
+                    <li><a href="about.html" class="nav__link">من نحن</a></li>
+                    <li><a href="contact.html" class="nav__link nav__link--active">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="u-flex">
+                <button class="mobile-toggle" id="mobile-toggle"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="u-py-2xl" style="padding-top: 150px;">
+        <div class="container">
+            <div class="u-text-center u-mb-xl reveal">
+                <h1 class="u-weight-900" style="font-size: 3rem;">دعنا نساعدك <span class="u-text-primary">في بناء هوية مذهلة</span></h1>
+                <p class="u-text-muted">نحن هنا للإجابة على كافة استفساراتكم التقنية والتجارية بفاعلية وسرعة.</p>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Info cards -->
+                <div class="reveal">
+                    <div class="card u-mb-lg">
+                        <h4 class="u-mb-lg u-weight-900">معلومات التواصل المباشر</h4>
+                        <div class="u-flex u-mb-lg">
+                            <span class="process-step-icon" style="width: 50px; height: 50px; font-size: 1.25rem;"><i class="fa-solid fa-phone"></i></span>
+                            <div>
+                                <small class="u-text-muted">ارسل لنا استفسارك هاتفيًا</small>
+                                <p class="u-weight-900">+20 123 456 789</p>
+                            </div>
+                        </div>
+                        <div class="u-flex u-mb-lg">
+                            <span class="process-step-icon" style="width: 50px; height: 50px; font-size: 1.25rem;"><i class="fa-solid fa-envelope"></i></span>
+                            <div>
+                                <small class="u-text-muted">البريد الإلكتروني المباشر</small>
+                                <p class="u-weight-900">hello@demo-printing.com</p>
+                            </div>
+                        </div>
+                        <div class="u-flex">
+                            <span class="process-step-icon" style="width: 50px; height: 50px; font-size: 1.25rem;"><i class="fa-solid fa-location-dot"></i></span>
+                            <div>
+                                <small class="u-text-muted">المقر الرئيسي والمصنع</small>
+                                <p class="u-weight-900">القاهرة، المنطقة الصناعية الرابعة، بلوك 44</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card" style="background: var(--primary); color: white; text-align: center;">
+                        <h4 class="u-mb-md u-weight-900" style="color: white;">ساعات العمل الرسمية</h4>
+                        <p style="opacity: 0.8; font-size: 0.9rem;">السبت - الخميس: 9:00 ص - 6:00 م</p>
+                        <p style="opacity: 0.8; font-size: 0.9rem;">الجمعة: عطلة أسبوعية</p>
+                    </div>
+                </div>
+
+                <!-- Premium Form -->
+                <div class="card reveal reveal-delay-1" style="padding: 40px;">
+                    <h3 class="u-mb-lg u-weight-900">أرسل لنا استفسارك</h3>
+                    <form id="contact-form">
+                        <div class="grid-2-col" style="margin-bottom: 20px;">
+                            <div class="form-field-group" style="margin-bottom: 0;">
+                                <label class="input-label">الاسم الكامل</label>
+                                <div class="premium-field">
+                                    <input type="text" class="premium-input" placeholder="مثال: أحمد محمد" required>
+                                    <i class="fa-solid fa-user field-icon"></i>
+                                </div>
+                            </div>
+                            <div class="form-field-group" style="margin-bottom: 0;">
+                                <label class="input-label">رقم الهاتف</label>
+                                <div class="premium-field">
+                                    <input type="tel" class="premium-input" placeholder="+20..." required>
+                                    <i class="fa-solid fa-phone field-icon"></i>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-field-group">
+                            <label class="input-label">نوع المشروع / الطلب</label>
+                            <div class="premium-field">
+                                <select class="premium-select">
+                                    <option>تغليف وعلب مخصصة</option>
+                                    <option>مطبوعات ورقية وبطاقات</option>
+                                    <option>هدايا دعائية ومواد ترويجية</option>
+                                    <option>استشارة بخصوص الهوية البصرية</option>
+                                    <option>أخرى</option>
+                                </select>
+                                <i class="fa-solid fa-briefcase field-icon"></i>
+                            </div>
+                        </div>
+
+                        <div class="form-field-group">
+                            <label class="input-label">تفاصيل الطلب (اختياري)</label>
+                            <div class="premium-field">
+                                <textarea class="premium-textarea" rows="4" placeholder="اكتب لنا أي تفاصيل تهمك بخصوص المشروع..."></textarea>
+                                <i class="fa-solid fa-comment-dots field-icon" style="top: 15px;"></i>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn--primary" style="width: 100%; padding: 18px;">إرسال الاستفسار الآن</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Map View Placeholder -->
+            <div class="u-py-2xl reveal">
+                <div class="placeholder" style="height: 400px; width: 100%; border-radius: var(--radius-lg);">
+                    <i class="fa-solid fa-map-location-dot" style="font-size: 3rem; opacity: 0.1;"></i>
+                    <p class="u-mt-md">MAP: Google Maps Interaction View - Office Location (Cairo Industrial Zone)</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="u-py-xl" style="background: var(--bg-white); border-top: 1px solid var(--border);">
+        <div class="container u-text-center">
+            <h2 class="logo u-mb-sm">LOGO</h2>
+            <p style="opacity: 0.5;">جميع الحقوق محفوظة &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Specific Contact Form Simulation (Premium State)
+        document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            
+            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> جاري الإرسال...';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                btn.style.background = '#10b981';
+                btn.style.borderColor = '#10b981';
+                btn.innerText = 'تم الإرسال بنجاح! شكراً لك';
+                e.target.reset();
+                setTimeout(() => {
+                    btn.style.background = '';
+                    btn.style.borderColor = '';
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                }, 4000);
+            }, 1800);
+        });
+    </script>
+</body>
+</html>

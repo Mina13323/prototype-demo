@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>من نحن | مطبعة LOGO - قصة التميز في الطباعة</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header header--sticky">
+        <div class="container navbar">
+            <a href="index.html" class="logo">LOGO</a>
+            <nav class="nav" id="main-nav">
+                <ul class="nav__list">
+                    <li><a href="index.html" class="nav__link">الرئيسية</a></li>
+                    <li><a href="shop.html" class="nav__link">المتجر</a></li>
+                    <li><a href="about.html" class="nav__link nav__link--active">من نحن</a></li>
+                    <li><a href="contact.html" class="nav__link">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="u-flex">
+                <button class="mobile-toggle" id="mobile-toggle"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="u-py-2xl" style="background: var(--off-white); padding-top: 180px;">
+            <div class="container u-text-center reveal">
+                <h1 class="u-weight-900" style="font-size: 3.5rem;">عن <span class="u-text-primary">مطبعة LOGO</span></h1>
+                <div style="width: 60px; height: 3px; background: var(--primary); margin: 20px auto;"></div>
+                <p style="opacity: 0.8; max-width: 800px; margin: 0 auto; font-size: 1.2rem;">نحن شريكك الإبداعي في بناء الهوية البصرية، نجمع بين عراقة الفن وأحدث تقنيات الطباعة الرقمية في العالم لتقديم حلول تليق بطموحات أعمالكم.</p>
+            </div>
+        </section>
+
+        <!-- Our Story -->
+        <section class="u-py-2xl">
+            <div class="container">
+                <div class="u-grid" style="grid-template-columns: 1fr 1fr; align-items: center; gap: 80px;">
+                    <div class="reveal">
+                        <h2 class="u-weight-900 u-mb-md">رؤيتنا <span class="u-text-primary">وأهدافنا</span></h2>
+                        <p class="u-mb-lg">تأسست LOGO لتكون المرجع الأول في عالم الطباعة والتغليف الفاخر. نحن نؤمن أن كل مطبوع هو سفير لعلامتك التجارية، لذا لا نساوم أبداً على الجودة.</p>
+                        
+                        <div class="u-grid" style="grid-template-columns: 1fr 1fr; gap: 20px;">
+                            <div class="card u-text-center">
+                                <i class="fa-solid fa-bullseye u-text-primary u-mb-md" style="font-size: 2rem;"></i>
+                                <h4 class="u-mb-sm">الدقة</h4>
+                                <p style="font-size: 0.8rem;">اهتمام فائق بأصغر التفاصيل الفنية في كل طلب.</p>
+                            </div>
+                            <div class="card u-text-center">
+                                <i class="fa-solid fa-rocket u-text-primary u-mb-md" style="font-size: 2rem;"></i>
+                                <h4 class="u-mb-sm">الابتكار</h4>
+                                <p style="font-size: 0.8rem;">تطوير مستمر للأدوات والخامات المستخدمة في الإنتاج.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="product-card__visual reveal reveal-delay-1" style="height: 450px;">
+                        <img src="https://images.unsplash.com/photo-1621259182978-f09e5e2ca09a?auto=format&fit=crop&q=80&w=1200" alt="Factory Floor" class="product-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="u-py-2xl" id="stats" style="background: var(--primary); color: white;">
+            <div class="container u-grid grid-4 u-text-center reveal">
+                <div>
+                    <h2 class="u-weight-900" style="color: white; font-size: 3rem;">+12</h2>
+                    <p style="opacity: 0.7;">عام من الخبرة</p>
+                </div>
+                <div>
+                    <h2 class="u-weight-900" style="color: white; font-size: 3rem;">+5000</h2>
+                    <p style="opacity: 0.7;">عميل سعيد</p>
+                </div>
+                <div>
+                    <h2 class="u-weight-900" style="color: white; font-size: 3rem;">+100</h2>
+                    <p style="opacity: 0.7;">منتج مخصص</p>
+                </div>
+                <div>
+                    <h2 class="u-weight-900" style="color: white; font-size: 3rem;">24/7</h2>
+                    <p style="opacity: 0.7;">دعم فني مستمر</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="u-py-xl" style="background: var(--bg-white); border-top: 1px solid var(--border);">
+        <div class="container u-text-center">
+            <h2 class="logo u-mb-sm">LOGO</h2>
+            <p style="opacity: 0.5; font-size: 0.85rem;">جميع الحقوق محفوظة &copy; 2026</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
